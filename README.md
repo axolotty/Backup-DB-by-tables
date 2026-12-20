@@ -3,7 +3,7 @@
 ![Bash](https://img.shields.io/badge/Bash-5%2B-informational?style=for-the-badge)
 ![MySQL](https://img.shields.io/badge/MySQL-MariaDB-4479A1?style=for-the-badge)
 ![Linux](https://img.shields.io/badge/Linux-Debian%2FUbuntu-orange?style=for-the-badge)
-![Licence](https://img.shields.io/badge/Licence-MIT-green?style=for-the-badge)
+![Licence](https://img.shields.io/badge/Licence-Unlicense-green?style=for-the-badge)
 
 Script Bash de sauvegarde d'une base de données MySQL/MariaDB **table par table**. Chaque table est exportée dans un fichier `.sql` séparé, puis l'ensemble est archivé dans un `.tar.bz2` horodaté. Les archives plus anciennes qu'un nombre de jours défini sont supprimées automatiquement.
 
@@ -91,4 +91,4 @@ Sauvegarde quotidienne à 3h du matin :
 
 ## Licence
 
-MIT © Axolotty
+[Unlicense](LICENSE)
